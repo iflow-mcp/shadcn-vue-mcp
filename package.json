@@ -1,15 +1,15 @@
 {
-  "name": "mcp-server",
+  "name": "@iflow-mcp/shadcn-vue-mcp",
   "module": "src/index.ts",
   "main": "build/index.js",
   "type": "module",
   "version": "1.0.1",
   "description": "A powerful AI Agent tool that helps developers instantly create high-quality UI components",
-  "private": true,
+
   "author": "gavin",
   "license": "Apache-2.0",
   "bin": {
-    "shadcn-vue-mcp": "build/http-server.js"
+    "shadcn-vue-mcp": "build/index.js"
   },
   "files": [
     "build"
